@@ -1,7 +1,19 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lydiaheitman.github.io/Florence-Study-Abroad-Guide/index.html</loc></url>
-  <url><loc>https://lydiaheitman.github.io/Florence-Study-Abroad-Guide/budget-travel.html</loc></url>
-  <url><loc>https://lydiaheitman.github.io/Florence-Study-Abroad-Guide/itineraries.html</loc></url>
-  <url><loc>https://lydiaheitman.github.io/Florence-Study-Abroad-Guide/florence-activities.html</loc></url>
+  <url>
+    <loc>https://lydiaheitman.github.io/Florence-Study-Abroad-Guide/</loc>
+  </url>
+  <url>
+    <loc>https://lydiaheitman.github.io/Florence-Study-Abroad-Guide/budget-travel.html</loc>
+  </url>
+  <url>
+    <loc>https://lydiaheitman.github.io/Florence-Study-Abroad-Guide/itineraries.html</loc>
+  </url>
+  <url>
+    <loc>https://lydiaheitman.github.io/Florence-Study-Abroad-Guide/florence-activities.html</loc>
+  </url>
+  <url>
+    <loc>https://lydiaheitman.github.io/Florence-Study-Abroad-Guide/study-abroad-tips.html</loc>
+  </url>
 </urlset>
